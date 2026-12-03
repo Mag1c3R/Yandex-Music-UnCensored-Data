@@ -1,0 +1,39 @@
+{
+  "sources": [
+    {
+      "key": "legacy",
+      "repository": "https://github.com/Hazzz895/FckCensorData",
+      "commit": "10187b7af56f311fe141a3c9b75483798bf0f589",
+      "listed": 1516,
+      "withAudio": 1498,
+      "missingAudio": [
+        "48950737",
+        "81537226",
+        "109708192",
+        "111923527",
+        "112996865",
+        "112996866",
+        "112996869",
+        "112996870",
+        "112996871",
+        "112996873",
+        "112996874",
+        "112996876",
+        "112996880",
+        "112996884",
+        "131210884",
+        "134223797",
+        "134265216",
+        "134997166"
+      ]
+    },
+    {
+      "key": "v2",
+      "repository": "https://github.com/fcensor-data/FkCensorData",
+      "commit": "59919c6af79bfbadf13bf7c36b9469995ef18568",
+      "listed": 2534,
+      "withAudio": 2534,
+      "missingAudio": []
+    }
+  ]
+}
