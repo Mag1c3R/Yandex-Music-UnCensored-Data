@@ -1,13 +1,13 @@
 {
   "project": "Yandex-Music-UnCensored-Data",
   "schemaVersion": 1,
-  "version": "1.0.1",
+  "version": "1.0.2",
   "counts": {
-    "local_synthetic": 244,
+    "local_synthetic": 250,
     "overlap": 1491,
-    "unique": 2576,
-    "unverified": 2576,
-    "yandex_candidates": 2332
+    "unique": 2589,
+    "unverified": 2589,
+    "yandex_candidates": 2339
   },
   "sources": [
     {
@@ -18,7 +18,7 @@
     {
       "key": "v2",
       "repository": "https://github.com/fcensor-data/FkCensorData",
-      "count": 2569
+      "count": 2582
     }
   ],
   "tracks": [
@@ -200,6 +200,14 @@
     },
     {
       "id": "25168293",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "25168294",
       "kind": "yandex_candidate",
       "sources": [
         "v2"
@@ -3970,6 +3978,14 @@
     },
     {
       "id": "50163050",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "50208527",
       "kind": "yandex_candidate",
       "sources": [
         "v2"
@@ -9826,6 +9842,14 @@
       "kind": "yandex_candidate",
       "sources": [
         "legacy",
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "107367768",
+      "kind": "yandex_candidate",
+      "sources": [
         "v2"
       ],
       "status": "pending_review"
@@ -18892,6 +18916,14 @@
       "status": "pending_review"
     },
     {
+      "id": "147713024",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "147901516",
       "kind": "yandex_candidate",
       "sources": [
@@ -19551,6 +19583,22 @@
       "status": "pending_review"
     },
     {
+      "id": "149155926",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "149155927",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "149155930",
       "kind": "yandex_candidate",
       "sources": [
@@ -19757,6 +19805,14 @@
       "kind": "yandex_candidate",
       "sources": [
         "legacy"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "149343245",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
       ],
       "status": "pending_review"
     },
@@ -22115,6 +22171,54 @@
     },
     {
       "id": "600000001000253",
+      "kind": "local_synthetic",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "600000001000254",
+      "kind": "local_synthetic",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "600000001000255",
+      "kind": "local_synthetic",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "600000001000256",
+      "kind": "local_synthetic",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "600000001000257",
+      "kind": "local_synthetic",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "600000001000258",
+      "kind": "local_synthetic",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "600000001000259",
       "kind": "local_synthetic",
       "sources": [
         "v2"
