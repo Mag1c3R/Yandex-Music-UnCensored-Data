@@ -30,9 +30,9 @@
     {
       "key": "v2",
       "repository": "https://github.com/fcensor-data/FkCensorData",
-      "commit": "0e65aac3d100e60e70933666a9d7ffd75152fdc5",
-      "listed": 2582,
-      "withAudio": 2582,
+      "commit": "38d30163ee92fac246d3e0f7066caa3c84b55f72",
+      "listed": 2588,
+      "withAudio": 2588,
       "missingAudio": []
     }
   ]

@@ -1,13 +1,13 @@
 {
   "project": "Yandex-Music-UnCensored-Data",
   "schemaVersion": 1,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "counts": {
     "local_synthetic": 250,
     "overlap": 1491,
-    "unique": 2589,
-    "unverified": 2589,
-    "yandex_candidates": 2339
+    "unique": 2595,
+    "unverified": 2595,
+    "yandex_candidates": 2345
   },
   "sources": [
     {
@@ -18,7 +18,7 @@
     {
       "key": "v2",
       "repository": "https://github.com/fcensor-data/FkCensorData",
-      "count": 2582
+      "count": 2588
     }
   ],
   "tracks": [
@@ -2983,6 +2983,14 @@
       "status": "pending_review"
     },
     {
+      "id": "45439391",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "45439392",
       "kind": "yandex_candidate",
       "sources": [
@@ -3577,6 +3585,14 @@
     },
     {
       "id": "48592089",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "48592090",
       "kind": "yandex_candidate",
       "sources": [
         "v2"
@@ -5199,6 +5215,22 @@
       "kind": "yandex_candidate",
       "sources": [
         "legacy",
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "61843248",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "61843252",
+      "kind": "yandex_candidate",
+      "sources": [
         "v2"
       ],
       "status": "pending_review"
@@ -13268,6 +13300,14 @@
       "status": "pending_review"
     },
     {
+      "id": "118618721",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "118663870",
       "kind": "yandex_candidate",
       "sources": [
@@ -17826,6 +17866,14 @@
       "kind": "yandex_candidate",
       "sources": [
         "legacy",
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "141197170",
+      "kind": "yandex_candidate",
+      "sources": [
         "v2"
       ],
       "status": "pending_review"
