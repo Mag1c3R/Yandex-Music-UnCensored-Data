@@ -23,6 +23,8 @@ jobs:
       - name: Build index
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          YMUC_PROXY_URL: ${{ secrets.YMUC_PROXY_URL }}
+          YMUC_PROXY_KEY: ${{ secrets.YMUC_PROXY_KEY }}
         run: node scripts/build.mjs
       - name: Commit changes
         run: |

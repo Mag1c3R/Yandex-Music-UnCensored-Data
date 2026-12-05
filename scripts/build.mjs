@@ -138,8 +138,58 @@ const index = {project: PROJECT, schemaVersion: 1, version, counts,
 const catalog = {schemaVersion: 1, version, count: 0, tracks: []};
 
 // ---- Third source: Yandex-Music-UnCensored-Tracks -> extra.json ----------------------------
-// Only IDs, file URLs and durations: Yandex answers GitHub's servers (US) with 451 on every request,
-// so titles, covers and album places are fetched by the mod itself, on the listener's side.
+// Yandex answers GitHub's servers (US) with 451, so its API is read through the project's proxy on
+// a Russian server (secrets YMUC_PROXY_URL, YMUC_PROXY_KEY). Without the proxy extra.json lists only
+// IDs, file URLs and durations, and the mod asks Yandex for the rest on the listener's side.
+const PROXY = /^https:\/\/[^/]+\/$/.test(process.env.YMUC_PROXY_URL || '') ? process.env.YMUC_PROXY_URL : '';
+const PROXY_KEY = process.env.YMUC_PROXY_KEY || '';
+const COVER = /^avatars\.yandex\.net\/get-music-content\/[0-9]{1,12}\/[A-Za-z0-9._-]{1,120}\/%%$/;
+async function ym(p) {
+  const ctrl = new AbortController(), t = setTimeout(() => ctrl.abort(), 15000);
+  try {
+    const r = await fetch(PROXY + p, {headers: {'X-YMUC-Key': PROXY_KEY}, signal: ctrl.signal});
+    if (!r.ok) throw new Error(`Яндекс через прокси: ${r.status} на ${p.split('?')[0]}`);
+    return (await r.json()).result;
+  } finally { clearTimeout(t); }
+}
+const ymArtists = list => (list || []).filter(a => ID.test(String(a?.id)) && a?.name).map(a => ({id: String(a.id), name: a.name}));
+// Yandex moved covers to music-avatars.music.yandex.net; the mod only loads avatars.yandex.net, which serves the same paths.
+const cover = uri => { const u = typeof uri === 'string' ? uri.replace(/^music-avatars\.music\.yandex\.net\//, 'avatars.yandex.net/') : ''; return COVER.test(u) ? u : undefined; };
+// Titles, covers and album places, in the list_v2 format. A hidden track has often lost its album;
+// its neighbours by ID come from the same upload, so the first neighbour by the same artist names it.
+async function yandexMeta(ids) {
+  const byId = new Map(), tracks = {}, albums = {}, full = new Map();
+  const one = async id => (await ym('tracks?track-ids=' + id).catch(() => null))?.[0] || null;
+  for (let i = 0; i < ids.length; i += 100) {
+    const part = ids.slice(i, i + 100), list = await ym('tracks?track-ids=' + part.join(',')).catch(() => null);
+    if (Array.isArray(list)) list.forEach(t => byId.set(String(t.id), t));
+    else for (const id of part) { const t = await one(id); if (t) byId.set(id, t); }   // a batch fails as a whole on one unknown ID
+  }
+  const album = async id => { if (!full.has(id)) full.set(id, await ym(`albums/${id}/with-tracks`).catch(() => null)); return full.get(id); };
+  for (const id of ids) {
+    const t = byId.get(id);
+    if (!t?.title) continue;
+    tracks[id] = {title: t.version ? `${t.title} (${t.version})` : t.title, artists: ymArtists(t.artists), durationMs: t.durationMs || undefined, coverUri: cover(t.coverUri)};
+    let albumId = String(t.albums?.[0]?.id || '');
+    const mine = new Set(ymArtists(t.artists).map(a => a.id));
+    for (let d = 1n; !ID.test(albumId) && d <= 4n; d++) for (const n of [BigInt(id) - d, BigInt(id) + d]) {
+      const x = await one(String(n));
+      if (x && ymArtists(x.artists).some(a => mine.has(a.id)) && x.albums?.[0]?.id) { albumId = String(x.albums[0].id); break; }
+    }
+    const al = ID.test(albumId) ? await album(albumId) : null;
+    if (!Array.isArray(al?.volumes)) continue;
+    albums[albumId] ||= {title: al.title, artists: ymArtists(al.artists), coverUri: cover(al.coverUri), volumes: al.volumes.map(v => v.map(x => String(x.id)))};
+    const vols = albums[albumId].volumes;
+    if (!vols.flat().includes(id)) {   // back to its place by ID order: Yandex numbers an album's tracks in release order
+      let vi = 0, at = -1;
+      for (const [i, v] of vols.entries()) { const k = v.findIndex(x => BigInt(x) > BigInt(id)); if (k >= 0) { vi = i; at = k; break; } vi = i; at = v.length; }
+      if (vols.length) vols[vi].splice(at, 0, id);
+    }
+    tracks[id].coverUri ||= albums[albumId].coverUri;
+  }
+  for (const al of Object.values(albums)) al.volumes = al.volumes.map(v => v.map(x => ({id: x})));
+  return {tracks, albums};
+}
 const tracksTree = await get(`https://api.github.com/repos/${TRACKS_REPO}/git/trees/main?recursive=1`);
 if (tracksTree.truncated) throw new Error('Tree truncated: ' + TRACKS_REPO);
 const extraReport = {key: 'tracks', repository: 'https://github.com/' + TRACKS_REPO,
@@ -190,7 +240,18 @@ for (const id of [...trackFiles.keys()].sort((a, b) => a.localeCompare(b, 'en', 
 }
 extraReport.added = extraIds.length;
 report.sources.push(extraReport);
+let extraMeta = {};
+if (PROXY && PROXY_KEY && extraIds.length) {
+  try {
+    const ids = extraIds.map(x => x.id || x);
+    extraMeta = await yandexMeta(ids);
+    for (const id of ids) if (!extraMeta.tracks[id]) extraReport.skipped.push({file: trackFiles.get(id), reason: 'в Яндексе нет трека с таким ID'});
+    for (const [id, t] of Object.entries(extraMeta.tracks)) t.durationMs ||= extraIds.find(x => x.id === id)?.durationMs;
+    extraReport.withMeta = Object.keys(extraMeta.tracks).length;
+  } catch (e) { console.warn('Яндекс через прокси недоступен:', e.message); extraMeta = {}; }
+}
 const extra = {sources: [{
+  ...extraMeta,
   tracksStorages: [{urlTemplate: `raw.githubusercontent.com/${TRACKS_REPO}/refs/heads/main/tracks/%%.mp3`, trackIds: extraIds}],
 }]};
 
@@ -205,4 +266,4 @@ await writeFile(path.join(ROOT, 'data/report.json'), json(report));
 
 console.log(`version ${version}${previous && sameTracks ? ' (без изменений)' : ''}: ${counts.unique} ID, ` +
   report.sources.filter(s => s.listed).map(s => `${s.key} ${s.withAudio}/${s.listed}`).join(', ') + `, в обоих ${counts.overlap}` +
-  `; свои треки (extra.json): ${extraReport.added}` + (extraReport.skipped.length ? `, пропущено ${extraReport.skipped.length}` : ''));
+  `; свои треки (extra.json): ${extraReport.added}` + (extraReport.withMeta != null ? `, с данными Яндекса ${extraReport.withMeta}` : '') + (extraReport.skipped.length ? `, пропущено ${extraReport.skipped.length}` : ''));
