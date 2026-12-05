@@ -24,6 +24,17 @@
           "durationMs": 194769,
           "coverUri": "avatars.yandex.net/get-music-content/21049049/439acd26.a.26461044-3/%%"
         },
+        "80145663": {
+          "title": "подруга",
+          "artists": [
+            {
+              "id": "6286764",
+              "name": "алёна швец."
+            }
+          ],
+          "durationMs": 137404,
+          "coverUri": "avatars.yandex.net/get-music-content/21049049/439acd26.a.26461044-3/%%"
+        },
         "124271555": {
           "title": "Универ",
           "artists": [
@@ -56,6 +67,9 @@
               },
               {
                 "id": "80145662"
+              },
+              {
+                "id": "80145663"
               },
               {
                 "id": "80145665"
@@ -136,6 +150,10 @@
             {
               "id": "80145660",
               "durationMs": 194769
+            },
+            {
+              "id": "80145663",
+              "durationMs": 137404
             },
             {
               "id": "124271555",
