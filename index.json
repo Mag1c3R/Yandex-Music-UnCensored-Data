@@ -1,13 +1,13 @@
 {
   "project": "Yandex-Music-UnCensored-Data",
   "schemaVersion": 1,
-  "version": "1.0.3",
+  "version": "1.0.4",
   "counts": {
-    "local_synthetic": 250,
+    "local_synthetic": 251,
     "overlap": 1491,
-    "unique": 2595,
-    "unverified": 2595,
-    "yandex_candidates": 2345
+    "unique": 2641,
+    "unverified": 2641,
+    "yandex_candidates": 2390
   },
   "sources": [
     {
@@ -18,7 +18,7 @@
     {
       "key": "v2",
       "repository": "https://github.com/fcensor-data/FkCensorData",
-      "count": 2588
+      "count": 2634
     }
   ],
   "tracks": [
@@ -40,6 +40,14 @@
     },
     {
       "id": "14659035",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "14659040",
       "kind": "yandex_candidate",
       "sources": [
         "v2"
@@ -683,7 +691,23 @@
       "status": "pending_review"
     },
     {
+      "id": "29851856",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "29851858",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "29851859",
       "kind": "yandex_candidate",
       "sources": [
         "v2"
@@ -1065,7 +1089,23 @@
       "status": "pending_review"
     },
     {
+      "id": "35006175",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "35006179",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "35050236",
       "kind": "yandex_candidate",
       "sources": [
         "v2"
@@ -1083,6 +1123,38 @@
     },
     {
       "id": "35304070",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "35304071",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "35304072",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "35304073",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "35304074",
       "kind": "yandex_candidate",
       "sources": [
         "v2"
@@ -3108,6 +3180,14 @@
       "status": "pending_review"
     },
     {
+      "id": "45930706",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "46844312",
       "kind": "yandex_candidate",
       "sources": [
@@ -3359,6 +3439,14 @@
       "kind": "yandex_candidate",
       "sources": [
         "legacy",
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "48591483",
+      "kind": "yandex_candidate",
+      "sources": [
         "v2"
       ],
       "status": "pending_review"
@@ -3643,6 +3731,22 @@
     },
     {
       "id": "48592143",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "48592150",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "48592188",
       "kind": "yandex_candidate",
       "sources": [
         "v2"
@@ -4118,6 +4222,14 @@
       "status": "pending_review"
     },
     {
+      "id": "50697026",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "50697041",
       "kind": "yandex_candidate",
       "sources": [
@@ -4493,6 +4605,14 @@
       "kind": "yandex_candidate",
       "sources": [
         "legacy",
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "53839012",
+      "kind": "yandex_candidate",
+      "sources": [
         "v2"
       ],
       "status": "pending_review"
@@ -5211,6 +5331,14 @@
       "status": "pending_review"
     },
     {
+      "id": "61843245",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "61843247",
       "kind": "yandex_candidate",
       "sources": [
@@ -5229,6 +5357,14 @@
     },
     {
       "id": "61843252",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "61843254",
       "kind": "yandex_candidate",
       "sources": [
         "v2"
@@ -5324,6 +5460,14 @@
     },
     {
       "id": "62804769",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "62804776",
       "kind": "yandex_candidate",
       "sources": [
         "v2"
@@ -5597,6 +5741,14 @@
       "status": "pending_review"
     },
     {
+      "id": "66668858",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "66668860",
       "kind": "yandex_candidate",
       "sources": [
@@ -5825,6 +5977,14 @@
       "kind": "yandex_candidate",
       "sources": [
         "legacy",
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "70033398",
+      "kind": "yandex_candidate",
+      "sources": [
         "v2"
       ],
       "status": "pending_review"
@@ -6096,6 +6256,14 @@
       "status": "pending_review"
     },
     {
+      "id": "71139099",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "71254429",
       "kind": "yandex_candidate",
       "sources": [
@@ -6149,6 +6317,14 @@
       "kind": "yandex_candidate",
       "sources": [
         "legacy",
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "72543154",
+      "kind": "yandex_candidate",
+      "sources": [
         "v2"
       ],
       "status": "pending_review"
@@ -6475,6 +6651,14 @@
       "status": "pending_review"
     },
     {
+      "id": "74969515",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "75060624",
       "kind": "yandex_candidate",
       "sources": [
@@ -6607,6 +6791,14 @@
       "kind": "yandex_candidate",
       "sources": [
         "legacy",
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "76462511",
+      "kind": "yandex_candidate",
+      "sources": [
         "v2"
       ],
       "status": "pending_review"
@@ -7078,6 +7270,14 @@
       "status": "pending_review"
     },
     {
+      "id": "81747392",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "81747393",
       "kind": "yandex_candidate",
       "sources": [
@@ -7147,6 +7347,14 @@
     },
     {
       "id": "81936382",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "81936383",
       "kind": "yandex_candidate",
       "sources": [
         "v2"
@@ -7449,6 +7657,14 @@
       "status": "pending_review"
     },
     {
+      "id": "84980693",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "84982384",
       "kind": "yandex_candidate",
       "sources": [
@@ -7617,6 +7833,14 @@
       "kind": "yandex_candidate",
       "sources": [
         "legacy",
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "89097071",
+      "kind": "yandex_candidate",
+      "sources": [
         "v2"
       ],
       "status": "pending_review"
@@ -8519,6 +8743,14 @@
       "status": "pending_review"
     },
     {
+      "id": "101121338",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "101386013",
       "kind": "yandex_candidate",
       "sources": [
@@ -8860,6 +9092,14 @@
       "kind": "yandex_candidate",
       "sources": [
         "legacy",
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "104242337",
+      "kind": "yandex_candidate",
+      "sources": [
         "v2"
       ],
       "status": "pending_review"
@@ -9887,6 +10127,14 @@
       "status": "pending_review"
     },
     {
+      "id": "107367770",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "107528942",
       "kind": "yandex_candidate",
       "sources": [
@@ -10379,6 +10627,14 @@
       "kind": "yandex_candidate",
       "sources": [
         "legacy",
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "108924318",
+      "kind": "yandex_candidate",
+      "sources": [
         "v2"
       ],
       "status": "pending_review"
@@ -11847,6 +12103,14 @@
       "status": "pending_review"
     },
     {
+      "id": "113054623",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "113095208",
       "kind": "yandex_candidate",
       "sources": [
@@ -12568,6 +12832,14 @@
       "status": "pending_review"
     },
     {
+      "id": "115904997",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "116086498",
       "kind": "yandex_candidate",
       "sources": [
@@ -12859,6 +13131,14 @@
       "kind": "yandex_candidate",
       "sources": [
         "legacy",
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "117419685",
+      "kind": "yandex_candidate",
+      "sources": [
         "v2"
       ],
       "status": "pending_review"
@@ -14335,6 +14615,14 @@
       "status": "pending_review"
     },
     {
+      "id": "122065507",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "122095885",
       "kind": "yandex_candidate",
       "sources": [
@@ -14523,6 +14811,14 @@
       "kind": "yandex_candidate",
       "sources": [
         "legacy",
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "123752241",
+      "kind": "yandex_candidate",
+      "sources": [
         "v2"
       ],
       "status": "pending_review"
@@ -14743,6 +15039,14 @@
       "kind": "yandex_candidate",
       "sources": [
         "legacy",
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "125338838",
+      "kind": "yandex_candidate",
+      "sources": [
         "v2"
       ],
       "status": "pending_review"
@@ -15591,6 +15895,14 @@
       "status": "pending_review"
     },
     {
+      "id": "131393843",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "131394968",
       "kind": "yandex_candidate",
       "sources": [
@@ -15895,6 +16207,14 @@
       "status": "pending_review"
     },
     {
+      "id": "132182984",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "132182987",
       "kind": "yandex_candidate",
       "sources": [
@@ -16169,6 +16489,14 @@
       "status": "pending_review"
     },
     {
+      "id": "132997206",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "133026374",
       "kind": "yandex_candidate",
       "sources": [
@@ -16331,6 +16659,14 @@
       "status": "pending_review"
     },
     {
+      "id": "133499715",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "133706042",
       "kind": "yandex_candidate",
       "sources": [
@@ -16371,6 +16707,14 @@
       "kind": "yandex_candidate",
       "sources": [
         "legacy",
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "134222487",
+      "kind": "yandex_candidate",
+      "sources": [
         "v2"
       ],
       "status": "pending_review"
@@ -18332,6 +18676,14 @@
       "status": "pending_review"
     },
     {
+      "id": "144973120",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "144973122",
       "kind": "yandex_candidate",
       "sources": [
@@ -18405,6 +18757,14 @@
     },
     {
       "id": "145356556",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "145513441",
       "kind": "yandex_candidate",
       "sources": [
         "v2"
@@ -22267,6 +22627,14 @@
     },
     {
       "id": "600000001000259",
+      "kind": "local_synthetic",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "600000001000260",
       "kind": "local_synthetic",
       "sources": [
         "v2"
