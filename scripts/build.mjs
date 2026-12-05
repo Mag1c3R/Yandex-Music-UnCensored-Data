@@ -31,7 +31,6 @@ const ID = /^\d{1,20}$/;
 const TRACKS_REPO = 'Mag1c3R/Yandex-Music-UnCensored-Tracks';
 const TRACKS_FILE = /^tracks\/(\d{1,20})\.mp3$/;
 const MAX_AUDIO = 24 * 1024 * 1024;
-const COVER = /^avatars\.yandex\.net\/get-music-content\/[0-9]{1,12}\/[A-Za-z0-9._-]{1,120}\/%%$/;
 const LOCAL = /^6000000\d{8}$/;
 const MAX = 30000;
 
@@ -139,35 +138,8 @@ const index = {project: PROJECT, schemaVersion: 1, version, counts,
 const catalog = {schemaVersion: 1, version, count: 0, tracks: []};
 
 // ---- Third source: Yandex-Music-UnCensored-Tracks -> extra.json ----------------------------
-const YM = 'https://api.music.yandex.net/';
-const ymHeaders = {'X-Yandex-Music-Client': 'YandexMusicAndroid/24023621'};
-const ym = (p, form) => get(YM + p, true, form
-  ? {method: 'POST', headers: {...ymHeaders, 'Content-Type': 'application/x-www-form-urlencoded'}, body: new URLSearchParams(form)}
-  : {headers: ymHeaders}).then(r => r.result);
-const ymArtists = list => (list || []).filter(a => ID.test(String(a?.id)) && a?.name).map(a => ({id: String(a.id), name: a.name}));
-// Yandex moved covers to music-avatars.music.yandex.net; the mod only loads avatars.yandex.net, which serves the same paths.
-const cover = uri => { const u = typeof uri === 'string' ? uri.replace(/^music-avatars\.music\.yandex\.net\//, 'avatars.yandex.net/') : ''; return COVER.test(u) ? u : undefined; };
-
-const artistAlbums = new Map();
-async function albumByRange(id, artists) {
-  const n = BigInt(id);
-  for (const a of (artists || []).slice(0, 3)) {
-    if (!ID.test(String(a?.id))) continue;
-    if (!artistAlbums.has(a.id)) artistAlbums.set(a.id, (async () => {
-      const list = (await ym(`artists/${a.id}/direct-albums?page-size=500`).catch(() => null))?.albums || [];
-      const out = [];
-      for (const al of list) {
-        const full = await ym(`albums/${al.id}/with-tracks`).catch(() => null);
-        const ids = (full?.volumes || []).flat().map(x => BigInt(x.id));
-        if (ids.length) out.push({id: String(al.id), min: ids.reduce((x, y) => (y < x ? y : x)), max: ids.reduce((x, y) => (y > x ? y : x))});
-      }
-      return out;
-    })());
-    const hit = (await artistAlbums.get(a.id)).find(al => n >= al.min - 3n && n <= al.max + 3n);
-    if (hit) return hit.id;
-  }
-  return '';
-}
+// Only IDs, file URLs and durations: Yandex answers GitHub's servers (US) with 451 on every request,
+// so titles, covers and album places are fetched by the mod itself, on the listener's side.
 const tracksTree = await get(`https://api.github.com/repos/${TRACKS_REPO}/git/trees/main?recursive=1`);
 if (tracksTree.truncated) throw new Error('Tree truncated: ' + TRACKS_REPO);
 const extraReport = {key: 'tracks', repository: 'https://github.com/' + TRACKS_REPO,
@@ -211,40 +183,14 @@ for (const e of tracksTree.tree) {
   if (e.size < 16 * 1024) { extraReport.skipped.push({file: e.path, reason: 'слишком маленький файл'}); continue; }
   trackFiles.set(m[1], e.path); trackSizes.set(m[1], e.size);
 }
-const extraTracks = {}, extraAlbums = {}, extraIds = [];
-const known = trackFiles.size ? await ym('tracks', {'track-ids': [...trackFiles.keys()].join(',')}) : [];
-const byId = new Map((known || []).map(t => [String(t.id), t]));
+const extraIds = [];
 for (const id of [...trackFiles.keys()].sort((a, b) => a.localeCompare(b, 'en', {numeric: true}))) {
-  const t = byId.get(id);
-  if (!t || !t.title) { extraReport.skipped.push({file: trackFiles.get(id), reason: 'в Яндексе нет трека с таким ID'}); continue; }
-  extraIds.push(id);
-  extraTracks[id] = {title: t.version ? `${t.title} (${t.version})` : t.title, artists: ymArtists(t.artists),
-    durationMs: t.durationMs || undefined, coverUri: cover(t.coverUri)};
-  if (!extraTracks[id].durationMs) extraTracks[id].durationMs = await fileDuration(trackFiles.get(id), trackSizes.get(id));
-  // A track cut out of an album goes back to its place: Yandex keeps album IDs in release order.
-  // A hidden track often lost its album link; then it is the artist's album whose ID range holds it.
-  const albumId = String(t.albums?.[0]?.id || await albumByRange(id, t.artists) || '');
-  if (ID.test(albumId)) {
-    const album = extraAlbums[albumId]?.raw || await ym(`albums/${albumId}/with-tracks`).catch(() => null);
-    if (album?.volumes) {
-      const vols = extraAlbums[albumId]?.volumes || album.volumes.map(v => v.map(x => String(x.id)));
-      if (!vols.flat().includes(id)) {
-        const n = BigInt(id);
-        let vi = 0, at = -1;
-        for (const [i, v] of vols.entries()) { const k = v.findIndex(x => BigInt(x) > n); if (k >= 0) { vi = i; at = k; break; } vi = i; at = v.length; }
-        vols[vi].splice(at, 0, id);
-      }
-      extraAlbums[albumId] = {raw: album, volumes: vols};
-      extraTracks[id].coverUri ||= cover(album.coverUri);
-    }
-  }
+  const durationMs = await fileDuration(trackFiles.get(id), trackSizes.get(id));
+  extraIds.push(durationMs ? {id, durationMs} : id);
 }
 extraReport.added = extraIds.length;
 report.sources.push(extraReport);
 const extra = {sources: [{
-  tracks: extraTracks,
-  albums: Object.fromEntries(Object.entries(extraAlbums).map(([k, {raw, volumes}]) => [k, {
-    title: raw.title, artists: ymArtists(raw.artists), coverUri: cover(raw.coverUri), volumes: volumes.map(v => v.map(x => ({id: x})))}])),
   tracksStorages: [{urlTemplate: `raw.githubusercontent.com/${TRACKS_REPO}/refs/heads/main/tracks/%%.mp3`, trackIds: extraIds}],
 }]};
 
