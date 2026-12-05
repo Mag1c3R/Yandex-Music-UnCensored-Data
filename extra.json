@@ -13,6 +13,17 @@
           "durationMs": 136856,
           "coverUri": "avatars.yandex.net/get-music-content/20113429/0c2ccaf4.a.26478302-2/%%"
         },
+        "80145660": {
+          "title": "две девочки",
+          "artists": [
+            {
+              "id": "6286764",
+              "name": "алёна швец."
+            }
+          ],
+          "durationMs": 194769,
+          "coverUri": "avatars.yandex.net/get-music-content/21049049/439acd26.a.26461044-3/%%"
+        },
         "124271555": {
           "title": "Универ",
           "artists": [
@@ -26,6 +37,32 @@
         }
       },
       "albums": {
+        "26461044": {
+          "title": "мелкая с гитарой",
+          "artists": [
+            {
+              "id": "6286764",
+              "name": "алёна швец."
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/21049049/439acd26.a.26461044-3/%%",
+          "volumes": [
+            [
+              {
+                "id": "80145659"
+              },
+              {
+                "id": "80145660"
+              },
+              {
+                "id": "80145662"
+              },
+              {
+                "id": "80145665"
+              }
+            ]
+          ]
+        },
         "26478302": {
           "title": "Проволока из одуванчиков",
           "artists": [
@@ -95,6 +132,10 @@
             {
               "id": "56920151",
               "durationMs": 136856
+            },
+            {
+              "id": "80145660",
+              "durationMs": 194769
             },
             {
               "id": "124271555",
