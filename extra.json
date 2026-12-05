@@ -1,8 +1,6 @@
 {
   "sources": [
     {
-      "tracks": {},
-      "albums": {},
       "tracksStorages": [
         {
           "urlTemplate": "raw.githubusercontent.com/Mag1c3R/Yandex-Music-UnCensored-Tracks/refs/heads/main/tracks/%%.mp3",
