@@ -1,6 +1,65 @@
 {
   "sources": [
     {
+      "tracks": {
+        "56920151": {
+          "title": "Мальчики не плачут",
+          "artists": [
+            {
+              "id": "6286764",
+              "name": "алёна швец."
+            }
+          ],
+          "durationMs": 136856,
+          "coverUri": "avatars.yandex.net/get-music-content/20113429/0c2ccaf4.a.26478302-2/%%"
+        }
+      },
+      "albums": {
+        "26478302": {
+          "title": "Проволока из одуванчиков",
+          "artists": [
+            {
+              "id": "6286764",
+              "name": "алёна швец."
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/20113429/0c2ccaf4.a.26478302-2/%%",
+          "volumes": [
+            [
+              {
+                "id": "56920148"
+              },
+              {
+                "id": "56920150"
+              },
+              {
+                "id": "56920151"
+              },
+              {
+                "id": "56920153"
+              },
+              {
+                "id": "56920154"
+              },
+              {
+                "id": "56920155"
+              },
+              {
+                "id": "56920157"
+              },
+              {
+                "id": "56920158"
+              },
+              {
+                "id": "56920159"
+              },
+              {
+                "id": "56920161"
+              }
+            ]
+          ]
+        }
+      },
       "tracksStorages": [
         {
           "urlTemplate": "raw.githubusercontent.com/Mag1c3R/Yandex-Music-UnCensored-Tracks/refs/heads/main/tracks/%%.mp3",
