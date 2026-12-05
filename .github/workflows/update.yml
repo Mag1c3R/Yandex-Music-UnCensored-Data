@@ -1,7 +1,7 @@
 name: Update index
 
 # Every 6 hours: re-read the source catalogs, check that the audio files exist,
-# and commit index.json if the set of track IDs changed.
+# and commit index.json / extra.json if the set of tracks changed.
 on:
   schedule:
     - cron: '17 */6 * * *'
@@ -26,9 +26,9 @@ jobs:
         run: node scripts/build.mjs
       - name: Commit changes
         run: |
-          git add -A index.json index.sha256 catalog.json catalog.sha256 data/report.json
+          git add -A index.json index.sha256 catalog.json catalog.sha256 extra.json data/report.json
           if git diff --cached --quiet; then echo "Без изменений"; exit 0; fi
-          v=$(jq -r .version index.json); n=$(jq '.tracks|length' index.json)
+          v=$(jq -r .version index.json); n=$(jq '.tracks|length' index.json); m=$(jq '.sources[0].tracksStorages[0].trackIds|length' extra.json)
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-            commit -m "Индекс $v: $n ID"
+            commit -m "Индекс $v: $n ID, своих треков $m"
           git push
