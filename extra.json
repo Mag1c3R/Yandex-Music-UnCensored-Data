@@ -57,6 +57,17 @@
           "durationMs": 117330,
           "coverUri": "avatars.yandex.net/get-music-content/20372582/1c967e99.a.34251266-1/%%"
         },
+        "142512511": {
+          "title": "овердоз",
+          "artists": [
+            {
+              "id": "23300354",
+              "name": "тёмный принц"
+            }
+          ],
+          "durationMs": 88740,
+          "coverUri": "avatars.yandex.net/get-music-content/16406615/4021ea61.a.38062165-1/%%"
+        },
         "151424722": {
           "title": "Универ (Speed up)",
           "artists": [
@@ -210,6 +221,23 @@
             ]
           ]
         },
+        "38062165": {
+          "title": "овердоз",
+          "artists": [
+            {
+              "id": "23300354",
+              "name": "тёмный принц"
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/16406615/4021ea61.a.38062165-1/%%",
+          "volumes": [
+            [
+              {
+                "id": "142512511"
+              }
+            ]
+          ]
+        },
         "42104666": {
           "title": "Универ (Speed up)",
           "artists": [
@@ -251,6 +279,10 @@
             {
               "id": "133499721",
               "durationMs": 117371
+            },
+            {
+              "id": "142512511",
+              "durationMs": 88790
             },
             {
               "id": "151424722",
