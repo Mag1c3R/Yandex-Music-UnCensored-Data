@@ -56,6 +56,17 @@
           ],
           "durationMs": 117330,
           "coverUri": "avatars.yandex.net/get-music-content/20372582/1c967e99.a.34251266-1/%%"
+        },
+        "151424722": {
+          "title": "Универ (Speed up)",
+          "artists": [
+            {
+              "id": "10886466",
+              "name": "Baby Cute"
+            }
+          ],
+          "durationMs": 102520,
+          "coverUri": "avatars.yandex.net/get-music-content/18172800/ec3ef0b5.a.42104666-1/%%"
         }
       },
       "albums": {
@@ -198,6 +209,23 @@
               }
             ]
           ]
+        },
+        "42104666": {
+          "title": "Универ (Speed up)",
+          "artists": [
+            {
+              "id": "10886466",
+              "name": "Baby Cute"
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/18172800/ec3ef0b5.a.42104666-1/%%",
+          "volumes": [
+            [
+              {
+                "id": "151424722"
+              }
+            ]
+          ]
         }
       },
       "tracksStorages": [
@@ -223,6 +251,10 @@
             {
               "id": "133499721",
               "durationMs": 117371
+            },
+            {
+              "id": "151424722",
+              "durationMs": 98011
             }
           ]
         }
