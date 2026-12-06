@@ -45,6 +45,17 @@
           ],
           "durationMs": 117330,
           "coverUri": "avatars.yandex.net/get-music-content/20031403/4cc9b8d1.a.30457257-5/%%"
+        },
+        "133499721": {
+          "title": "универ",
+          "artists": [
+            {
+              "id": "10886466",
+              "name": "Baby Cute"
+            }
+          ],
+          "durationMs": 117330,
+          "coverUri": "avatars.yandex.net/get-music-content/20372582/1c967e99.a.34251266-1/%%"
         }
       },
       "albums": {
@@ -137,6 +148,56 @@
               }
             ]
           ]
+        },
+        "34251266": {
+          "title": "SENSATION! A Cute Chaotic Trail",
+          "artists": [
+            {
+              "id": "10886466",
+              "name": "Baby Cute"
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/20372582/1c967e99.a.34251266-1/%%",
+          "volumes": [
+            [
+              {
+                "id": "133499714"
+              },
+              {
+                "id": "133499715"
+              },
+              {
+                "id": "133499716"
+              },
+              {
+                "id": "133499717"
+              },
+              {
+                "id": "133499719"
+              },
+              {
+                "id": "133499720"
+              },
+              {
+                "id": "133499721"
+              },
+              {
+                "id": "133499722"
+              },
+              {
+                "id": "133499723"
+              },
+              {
+                "id": "133499725"
+              },
+              {
+                "id": "133499726"
+              },
+              {
+                "id": "133499727"
+              }
+            ]
+          ]
         }
       },
       "tracksStorages": [
@@ -157,6 +218,10 @@
             },
             {
               "id": "124271555",
+              "durationMs": 117371
+            },
+            {
+              "id": "133499721",
               "durationMs": 117371
             }
           ]
