@@ -1,13 +1,13 @@
 {
   "project": "Yandex-Music-UnCensored-Data",
   "schemaVersion": 1,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "counts": {
     "local_synthetic": 251,
     "overlap": 1491,
-    "unique": 2641,
-    "unverified": 2641,
-    "yandex_candidates": 2390
+    "unique": 2644,
+    "unverified": 2644,
+    "yandex_candidates": 2393
   },
   "sources": [
     {
@@ -18,7 +18,7 @@
     {
       "key": "v2",
       "repository": "https://github.com/fcensor-data/FkCensorData",
-      "count": 2634
+      "count": 2637
     }
   ],
   "tracks": [
@@ -6249,6 +6249,14 @@
     },
     {
       "id": "70975552",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "70975555",
       "kind": "yandex_candidate",
       "sources": [
         "v2"
@@ -15255,6 +15263,22 @@
       "kind": "yandex_candidate",
       "sources": [
         "legacy",
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "126242677",
+      "kind": "yandex_candidate",
+      "sources": [
+        "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "126242681",
+      "kind": "yandex_candidate",
+      "sources": [
         "v2"
       ],
       "status": "pending_review"
