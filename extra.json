@@ -2,28 +2,6 @@
   "sources": [
     {
       "tracks": {
-        "56920151": {
-          "title": "Мальчики не плачут",
-          "artists": [
-            {
-              "id": "6286764",
-              "name": "алёна швец."
-            }
-          ],
-          "durationMs": 136856,
-          "coverUri": "avatars.yandex.net/get-music-content/20113429/0c2ccaf4.a.26478302-2/%%"
-        },
-        "80145660": {
-          "title": "две девочки",
-          "artists": [
-            {
-              "id": "6286764",
-              "name": "алёна швец."
-            }
-          ],
-          "durationMs": 194769,
-          "coverUri": "avatars.yandex.net/get-music-content/21049049/439acd26.a.26461044-3/%%"
-        },
         "80145663": {
           "title": "подруга",
           "artists": [
@@ -67,17 +45,6 @@
           ],
           "durationMs": 88740,
           "coverUri": "avatars.yandex.net/get-music-content/16406615/4021ea61.a.38062165-1/%%"
-        },
-        "151424722": {
-          "title": "Универ (Speed up)",
-          "artists": [
-            {
-              "id": "10886466",
-              "name": "Baby Cute"
-            }
-          ],
-          "durationMs": 102520,
-          "coverUri": "avatars.yandex.net/get-music-content/18172800/ec3ef0b5.a.42104666-1/%%"
         }
       },
       "albums": {
@@ -96,9 +63,6 @@
                 "id": "80145659"
               },
               {
-                "id": "80145660"
-              },
-              {
                 "id": "80145662"
               },
               {
@@ -106,50 +70,6 @@
               },
               {
                 "id": "80145665"
-              }
-            ]
-          ]
-        },
-        "26478302": {
-          "title": "Проволока из одуванчиков",
-          "artists": [
-            {
-              "id": "6286764",
-              "name": "алёна швец."
-            }
-          ],
-          "coverUri": "avatars.yandex.net/get-music-content/20113429/0c2ccaf4.a.26478302-2/%%",
-          "volumes": [
-            [
-              {
-                "id": "56920148"
-              },
-              {
-                "id": "56920150"
-              },
-              {
-                "id": "56920151"
-              },
-              {
-                "id": "56920153"
-              },
-              {
-                "id": "56920154"
-              },
-              {
-                "id": "56920155"
-              },
-              {
-                "id": "56920157"
-              },
-              {
-                "id": "56920158"
-              },
-              {
-                "id": "56920159"
-              },
-              {
-                "id": "56920161"
               }
             ]
           ]
@@ -237,29 +157,16 @@
               }
             ]
           ]
-        },
-        "42104666": {
-          "title": "Универ (Speed up)",
-          "artists": [
-            {
-              "id": "10886466",
-              "name": "Baby Cute"
-            }
-          ],
-          "coverUri": "avatars.yandex.net/get-music-content/18172800/ec3ef0b5.a.42104666-1/%%",
-          "volumes": [
-            [
-              {
-                "id": "151424722"
-              }
-            ]
-          ]
         }
       },
       "tracksStorages": [
         {
           "urlTemplate": "raw.githubusercontent.com/Mag1c3R/Yandex-Music-UnCensored-Tracks/refs/heads/main/tracks/%%.mp3",
           "trackIds": [
+            {
+              "id": "56554042",
+              "durationMs": 129097
+            },
             {
               "id": "56920151",
               "durationMs": 136856

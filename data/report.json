@@ -38,11 +38,28 @@
     {
       "key": "tracks",
       "repository": "https://github.com/Mag1c3R/Yandex-Music-UnCensored-Tracks",
-      "commit": "c5cd3bb9cddecca2e9d4f633b7bc59968d87f3b5",
-      "files": 7,
-      "added": 7,
-      "skipped": [],
-      "withMeta": 7
+      "commit": "60ffa1540781939ddfd51b0996dd5ecb1eb62c3f",
+      "files": 8,
+      "added": 8,
+      "skipped": [
+        {
+          "file": "tracks/56554042.mp3",
+          "reason": "в Яндексе нет трека с таким ID"
+        },
+        {
+          "file": "tracks/56920151.mp3",
+          "reason": "в Яндексе нет трека с таким ID"
+        },
+        {
+          "file": "tracks/80145660.mp3",
+          "reason": "в Яндексе нет трека с таким ID"
+        },
+        {
+          "file": "tracks/151424722.mp3",
+          "reason": "в Яндексе нет трека с таким ID"
+        }
+      ],
+      "withMeta": 4
     }
   ]
 }
