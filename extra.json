@@ -45,6 +45,17 @@
           ],
           "durationMs": 117330,
           "coverUri": "avatars.yandex.net/get-music-content/20031403/4cc9b8d1.a.30457257-5/%%"
+        },
+        "142512511": {
+          "title": "овердоз",
+          "artists": [
+            {
+              "id": "23300354",
+              "name": "тёмный принц"
+            }
+          ],
+          "durationMs": 88740,
+          "coverUri": "avatars.yandex.net/get-music-content/16406615/4021ea61.a.38062165-1/%%"
         }
       },
       "albums": {
@@ -137,6 +148,23 @@
               }
             ]
           ]
+        },
+        "38062165": {
+          "title": "овердоз",
+          "artists": [
+            {
+              "id": "23300354",
+              "name": "тёмный принц"
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/16406615/4021ea61.a.38062165-1/%%",
+          "volumes": [
+            [
+              {
+                "id": "142512511"
+              }
+            ]
+          ]
         }
       },
       "tracksStorages": [
@@ -158,6 +186,10 @@
             {
               "id": "124271555",
               "durationMs": 117371
+            },
+            {
+              "id": "142512511",
+              "durationMs": 88790
             }
           ]
         }
