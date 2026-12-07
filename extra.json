@@ -46,6 +46,28 @@
           "durationMs": 137330,
           "coverUri": "avatars.yandex.net/get-music-content/20900757/9abe3de5.a.8385649-4/%%"
         },
+        "56554072": {
+          "title": "Я хотела лишь сосать",
+          "artists": [
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "durationMs": 174130,
+          "coverUri": "avatars.yandex.net/get-music-content/20031403/8e7574ca.a.8385658-1/%%"
+        },
+        "56554074": {
+          "title": "Любимый, ты спишь?",
+          "artists": [
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "durationMs": 192000,
+          "coverUri": "avatars.yandex.net/get-music-content/20031403/8e7574ca.a.8385658-1/%%"
+        },
         "56554075": {
           "title": "Такси",
           "artists": [
@@ -90,6 +112,17 @@
           "durationMs": 136856,
           "coverUri": "avatars.yandex.net/get-music-content/20113429/0c2ccaf4.a.26478302-2/%%"
         },
+        "57841746": {
+          "title": "Zombie La Le",
+          "artists": [
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "durationMs": 155030,
+          "coverUri": "avatars.yandex.net/get-music-content/9867886/f36672d8.a.8726713-2/%%"
+        },
         "80145660": {
           "title": "две девочки",
           "artists": [
@@ -112,6 +145,32 @@
           "durationMs": 137404,
           "coverUri": "avatars.yandex.net/get-music-content/21049049/439acd26.a.26461044-3/%%"
         },
+        "107773575": {
+          "title": "#HABIBATI",
+          "artists": [
+            {
+              "id": "4952161",
+              "name": "Пошлая Молли"
+            },
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "durationMs": 153000,
+          "coverUri": "avatars.yandex.net/get-music-content/5413882/b4a49d6d.a.23686909-1/%%"
+        },
+        "119463001": {
+          "title": "Клуб (Bonus Track)",
+          "artists": [
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "durationMs": 156770,
+          "coverUri": "avatars.yandex.net/get-music-content/9867886/3812757d.a.28302113-1/%%"
+        },
         "124271555": {
           "title": "Универ",
           "artists": [
@@ -122,6 +181,17 @@
           ],
           "durationMs": 117330,
           "coverUri": "avatars.yandex.net/get-music-content/20031403/4cc9b8d1.a.30457257-5/%%"
+        },
+        "129507219": {
+          "title": "Блондинка",
+          "artists": [
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "durationMs": 104210,
+          "coverUri": "avatars.yandex.net/get-music-content/9868087/7e589dfa.a.32627805-1/%%"
         },
         "133499721": {
           "title": "универ",
@@ -258,6 +328,44 @@
             ]
           ]
         },
+        "8726713": {
+          "title": "Zombie La Le",
+          "artists": [
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/9867886/f36672d8.a.8726713-2/%%",
+          "volumes": [
+            [
+              {
+                "id": "57841746"
+              }
+            ]
+          ]
+        },
+        "23686909": {
+          "title": "#HABIBATI",
+          "artists": [
+            {
+              "id": "4952161",
+              "name": "Пошлая Молли"
+            },
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/5413882/b4a49d6d.a.23686909-1/%%",
+          "volumes": [
+            [
+              {
+                "id": "107773575"
+              }
+            ]
+          ]
+        },
         "26461044": {
           "title": "мелкая с гитарой",
           "artists": [
@@ -331,6 +439,50 @@
             ]
           ]
         },
+        "28302113": {
+          "title": "Сладкая Кровь",
+          "artists": [
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/9867886/3812757d.a.28302113-1/%%",
+          "volumes": [
+            [
+              {
+                "id": "119462991"
+              },
+              {
+                "id": "119462992"
+              },
+              {
+                "id": "119462993"
+              },
+              {
+                "id": "119462994"
+              },
+              {
+                "id": "119462995"
+              },
+              {
+                "id": "119462996"
+              },
+              {
+                "id": "119117996"
+              },
+              {
+                "id": "119462999"
+              },
+              {
+                "id": "119463000"
+              },
+              {
+                "id": "119463001"
+              }
+            ]
+          ]
+        },
         "30457257": {
           "title": "Универ",
           "artists": [
@@ -344,6 +496,35 @@
             [
               {
                 "id": "124271555"
+              }
+            ]
+          ]
+        },
+        "32627805": {
+          "title": "страх.com",
+          "artists": [
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/9868087/7e589dfa.a.32627805-1/%%",
+          "volumes": [
+            [
+              {
+                "id": "129507217"
+              },
+              {
+                "id": "129507218"
+              },
+              {
+                "id": "129507219"
+              },
+              {
+                "id": "129507220"
+              },
+              {
+                "id": "129507221"
               }
             ]
           ]
@@ -454,6 +635,14 @@
               "durationMs": 137378
             },
             {
+              "id": "56554072",
+              "durationMs": 174184
+            },
+            {
+              "id": "56554074",
+              "durationMs": 192026
+            },
+            {
               "id": "56554075",
               "durationMs": 160078
             },
@@ -470,6 +659,10 @@
               "durationMs": 136856
             },
             {
+              "id": "57841746",
+              "durationMs": 155063
+            },
+            {
               "id": "80145660",
               "durationMs": 194769
             },
@@ -478,8 +671,20 @@
               "durationMs": 137404
             },
             {
+              "id": "107773575",
+              "durationMs": 153051
+            },
+            {
+              "id": "119463001",
+              "durationMs": 156813
+            },
+            {
               "id": "124271555",
               "durationMs": 117371
+            },
+            {
+              "id": "129507219",
+              "durationMs": 104255
             },
             {
               "id": "133499721",
