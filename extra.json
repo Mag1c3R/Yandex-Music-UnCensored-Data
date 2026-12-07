@@ -24,6 +24,61 @@
           "durationMs": 129110,
           "coverUri": "avatars.yandex.net/get-music-content/17770778/c0890771.a.8385636-6/%%"
         },
+        "56554064": {
+          "title": "Сельский рейв",
+          "artists": [
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "durationMs": 140870,
+          "coverUri": "avatars.yandex.net/get-music-content/20900757/9abe3de5.a.8385649-4/%%"
+        },
+        "56554065": {
+          "title": "Spring Walk",
+          "artists": [
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "durationMs": 137330,
+          "coverUri": "avatars.yandex.net/get-music-content/20900757/9abe3de5.a.8385649-4/%%"
+        },
+        "56554075": {
+          "title": "Такси",
+          "artists": [
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "durationMs": 160050,
+          "coverUri": "avatars.yandex.net/get-music-content/20031403/8e7574ca.a.8385658-1/%%"
+        },
+        "56554076": {
+          "title": "Щеночек",
+          "artists": [
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "durationMs": 158140,
+          "coverUri": "avatars.yandex.net/get-music-content/20031403/8e7574ca.a.8385658-1/%%"
+        },
+        "56684523": {
+          "title": "Да я Хофманнита",
+          "artists": [
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "durationMs": 130110,
+          "coverUri": "avatars.yandex.net/get-music-content/142001/583897c5.a.8414737-1/%%"
+        },
         "56920151": {
           "title": "Мальчики не плачут",
           "artists": [
@@ -133,6 +188,72 @@
             [
               {
                 "id": "56554042"
+              }
+            ]
+          ]
+        },
+        "8385649": {
+          "title": "Ugly Doll",
+          "artists": [
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/20900757/9abe3de5.a.8385649-4/%%",
+          "volumes": [
+            [
+              {
+                "id": "56554063"
+              },
+              {
+                "id": "56554064"
+              },
+              {
+                "id": "56554065"
+              }
+            ]
+          ]
+        },
+        "8385658": {
+          "title": "Missing",
+          "artists": [
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/20031403/8e7574ca.a.8385658-1/%%",
+          "volumes": [
+            [
+              {
+                "id": "56554072"
+              },
+              {
+                "id": "56554074"
+              },
+              {
+                "id": "56554075"
+              },
+              {
+                "id": "56554076"
+              }
+            ]
+          ]
+        },
+        "8414737": {
+          "title": "Да я Хофманнита",
+          "artists": [
+            {
+              "id": "7269477",
+              "name": "HOFMANNITA"
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/142001/583897c5.a.8414737-1/%%",
+          "volumes": [
+            [
+              {
+                "id": "56684523"
               }
             ]
           ]
@@ -323,6 +444,26 @@
             {
               "id": "56554042",
               "durationMs": 129097
+            },
+            {
+              "id": "56554064",
+              "durationMs": 140878
+            },
+            {
+              "id": "56554065",
+              "durationMs": 137378
+            },
+            {
+              "id": "56554075",
+              "durationMs": 160078
+            },
+            {
+              "id": "56554076",
+              "durationMs": 158171
+            },
+            {
+              "id": "56684523",
+              "durationMs": 130142
             },
             {
               "id": "56920151",

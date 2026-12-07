@@ -38,11 +38,11 @@
     {
       "key": "tracks",
       "repository": "https://github.com/Mag1c3R/Yandex-Music-UnCensored-Tracks",
-      "commit": "2b1e756f0e18854ad8613a6242b44ddcba395e81",
-      "files": 9,
-      "added": 9,
+      "commit": "ff50d343bc80d1eccc4bb9a1c2f6a5cba9a9c49d",
+      "files": 14,
+      "added": 14,
       "skipped": [],
-      "withMeta": 9
+      "withMeta": 14
     }
   ]
 }
