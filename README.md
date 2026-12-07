@@ -1,6 +1,6 @@
 # Yandex-Music-UnCensored-Data (Mag1c3R)
 
-Индекс треков для [расширения](https://github.com/Mag1c3R/Yandex-Music-UnCensored-Extension) и [macOS-версии](https://github.com/Mag1c3R/Yandex-Music-UnCensored-macOS) Yandex-Music-UnCensored. Собран тем же способом, что и [база автора мода Iakovyt](https://github.com/Iakovyt/Yandex-Music-UnCensored-Data), но своим сборщиком.
+Индекс треков для [расширения](https://github.com/Mag1c3R/Yandex-Music-UnCensored-Extension) и [macOS-версии](https://github.com/Mag1c3R/Yandex-Music-UnCensored-macOS) Yandex-Music-UnCensored.
 
 **Здесь только номера треков (ID), аудиофайлов нет.** Файлы остаются в исходных репозиториях.
 
@@ -32,6 +32,6 @@ GitHub отключает задания по расписанию в репоз
 
 ## Как подключить
 
-Сейчас расширение и macOS-версия берут индекс у Iakovyt. Чтобы они брали этот, в их `core.js` достаточно заменить адрес `PROJECT_BASE` (а в расширении ещё `OWN` в `worker.js`, в macOS — в `service/index.cjs`) на `https://raw.githubusercontent.com/Mag1c3R/Yandex-Music-UnCensored-Data/refs/heads/main/`.
+Расширение, macOS, Windows, Android и iOS берут индекс отсюда: `https://raw.githubusercontent.com/Mag1c3R/Yandex-Music-UnCensored-Data/refs/heads/main/`.
 
 Неофициальный проект, не связан с Яндексом.
