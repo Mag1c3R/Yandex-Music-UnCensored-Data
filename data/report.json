@@ -41,8 +41,17 @@
       "commit": "360827961c521cb45792cbbfc04553eb062483cd",
       "files": 21,
       "added": 21,
-      "skipped": [],
-      "withMeta": 21
+      "skipped": [
+        {
+          "file": "tracks/56554040.mp3",
+          "reason": "в Яндексе нет трека с таким ID"
+        },
+        {
+          "file": "tracks/56554042.mp3",
+          "reason": "в Яндексе нет трека с таким ID"
+        }
+      ],
+      "withMeta": 19
     }
   ]
 }

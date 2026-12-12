@@ -2,28 +2,6 @@
   "sources": [
     {
       "tracks": {
-        "56554040": {
-          "title": "По кайфу",
-          "artists": [
-            {
-              "id": "7269477",
-              "name": "HOFMANNITA"
-            }
-          ],
-          "durationMs": 147740,
-          "coverUri": "avatars.yandex.net/get-music-content/16508792/ca4fed05.a.8385634-1/%%"
-        },
-        "56554042": {
-          "title": "Водный (Poppy Remix)",
-          "artists": [
-            {
-              "id": "7269477",
-              "name": "HOFMANNITA"
-            }
-          ],
-          "durationMs": 129110,
-          "coverUri": "avatars.yandex.net/get-music-content/17770778/c0890771.a.8385636-6/%%"
-        },
         "56554064": {
           "title": "Сельский рейв",
           "artists": [
@@ -239,40 +217,6 @@
         }
       },
       "albums": {
-        "8385634": {
-          "title": "По кайфу",
-          "artists": [
-            {
-              "id": "7269477",
-              "name": "HOFMANNITA"
-            }
-          ],
-          "coverUri": "avatars.yandex.net/get-music-content/16508792/ca4fed05.a.8385634-1/%%",
-          "volumes": [
-            [
-              {
-                "id": "56554040"
-              }
-            ]
-          ]
-        },
-        "8385636": {
-          "title": "Водный",
-          "artists": [
-            {
-              "id": "7269477",
-              "name": "HOFMANNITA"
-            }
-          ],
-          "coverUri": "avatars.yandex.net/get-music-content/17770778/c0890771.a.8385636-6/%%",
-          "volumes": [
-            [
-              {
-                "id": "56554042"
-              }
-            ]
-          ]
-        },
         "8385649": {
           "title": "Ugly Doll",
           "artists": [
