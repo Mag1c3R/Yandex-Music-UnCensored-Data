@@ -30,19 +30,19 @@
     {
       "key": "v2",
       "repository": "https://github.com/fcensor-data/FkCensorData",
-      "commit": "cf3e3f14fd972fb5d01535b3b1a6d8f805614b98",
-      "listed": 3306,
-      "withAudio": 3306,
+      "commit": "e84cb59a68dc9d35249103ef633d54d1e308341c",
+      "listed": 3307,
+      "withAudio": 3307,
       "missingAudio": []
     },
     {
       "key": "tracks",
       "repository": "https://github.com/Mag1c3R/Yandex-Music-UnCensored-Tracks",
-      "commit": "9de7b8c675b7662a4640fe319e2f87b132216d10",
-      "files": 22,
-      "added": 22,
+      "commit": "dbde27180147b3e8b800711020287b311d2e7864",
+      "files": 23,
+      "added": 23,
       "skipped": [],
-      "withMeta": 22
+      "withMeta": 23
     }
   ]
 }
