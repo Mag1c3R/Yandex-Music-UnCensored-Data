@@ -123,6 +123,17 @@
           "durationMs": 155030,
           "coverUri": "avatars.yandex.net/get-music-content/9867886/f36672d8.a.8726713-2/%%"
         },
+        "78856045": {
+          "title": "Любит она совсем другого",
+          "artists": [
+            {
+              "id": "4998322",
+              "name": "найтивыход"
+            }
+          ],
+          "durationMs": 216070,
+          "coverUri": "avatars.yandex.net/get-music-content/15142616/823c2296.a.14221095-3/%%"
+        },
         "80145660": {
           "title": "две девочки",
           "artists": [
@@ -374,6 +385,23 @@
             [
               {
                 "id": "57841746"
+              }
+            ]
+          ]
+        },
+        "14221095": {
+          "title": "Любит она совсем другого",
+          "artists": [
+            {
+              "id": "4998322",
+              "name": "найтивыход"
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/15142616/823c2296.a.14221095-3/%%",
+          "volumes": [
+            [
+              {
+                "id": "78856045"
               }
             ]
           ]
@@ -820,6 +848,10 @@
             {
               "id": "57841746",
               "durationMs": 155063
+            },
+            {
+              "id": "78856045",
+              "durationMs": 159167
             },
             {
               "id": "80145660",
