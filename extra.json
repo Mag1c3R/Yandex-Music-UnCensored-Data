@@ -156,6 +156,29 @@
           "durationMs": 137404,
           "coverUri": "avatars.yandex.net/get-music-content/21049049/439acd26.a.26461044-3/%%"
         },
+        "87860400": {
+          "title": "Цифры",
+          "artists": [
+            {
+              "id": "3246342",
+              "name": "Скриптонит"
+            },
+            {
+              "id": "5305499",
+              "name": "Индаблэк"
+            },
+            {
+              "id": "8295736",
+              "name": "qurt"
+            },
+            {
+              "id": "4299000",
+              "name": "RODIONIS"
+            }
+          ],
+          "durationMs": 208090,
+          "coverUri": "avatars.yandex.net/get-music-content/5309210/b1154cb1.a.17029531-1/%%"
+        },
         "99015596": {
           "title": "спайси роллы",
           "artists": [
@@ -402,6 +425,35 @@
             [
               {
                 "id": "78856045"
+              }
+            ]
+          ]
+        },
+        "17029531": {
+          "title": "Цифры",
+          "artists": [
+            {
+              "id": "3246342",
+              "name": "Скриптонит"
+            },
+            {
+              "id": "5305499",
+              "name": "Индаблэк"
+            },
+            {
+              "id": "8295736",
+              "name": "qurt"
+            },
+            {
+              "id": "4299000",
+              "name": "RODIONIS"
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/5309210/b1154cb1.a.17029531-1/%%",
+          "volumes": [
+            [
+              {
+                "id": "87860400"
               }
             ]
           ]
@@ -860,6 +912,10 @@
             {
               "id": "80145663",
               "durationMs": 137404
+            },
+            {
+              "id": "87860400",
+              "durationMs": 208118
             },
             {
               "id": "99015596",
