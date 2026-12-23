@@ -231,6 +231,29 @@
           "durationMs": 123790,
           "coverUri": "avatars.yandex.net/get-music-content/8316823/f266ec1d.a.24504379-1/%%"
         },
+        "117568197": {
+          "title": "ВИНТАЖ  (prod. by Wipo & Hool) (feat. SAGARA)",
+          "artists": [
+            {
+              "id": "4312100",
+              "name": "uniqe"
+            },
+            {
+              "id": "9838127",
+              "name": "nkeeei"
+            },
+            {
+              "id": "6600926",
+              "name": "ARTEM SHILOVETS"
+            },
+            {
+              "id": "4535963",
+              "name": "SAGARA"
+            }
+          ],
+          "durationMs": 179383,
+          "coverUri": "avatars.yandex.net/get-music-content/9837803/92726959.a.27463398-1/%%"
+        },
         "117568200": {
           "title": "ХОЧУ 18+  (prod. by Wipo) (feat. Voskresenskii)",
           "artists": [
@@ -663,6 +686,9 @@
                 "id": "117568196"
               },
               {
+                "id": "117568197"
+              },
+              {
                 "id": "117568198"
               },
               {
@@ -1052,6 +1078,10 @@
             {
               "id": "110355839",
               "durationMs": 127425
+            },
+            {
+              "id": "117568197",
+              "durationMs": 179383
             },
             {
               "id": "117568200",
