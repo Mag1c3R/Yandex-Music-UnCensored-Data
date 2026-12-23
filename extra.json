@@ -231,6 +231,29 @@
           "durationMs": 123790,
           "coverUri": "avatars.yandex.net/get-music-content/8316823/f266ec1d.a.24504379-1/%%"
         },
+        "117568200": {
+          "title": "ХОЧУ 18+  (prod. by Wipo) (feat. Voskresenskii)",
+          "artists": [
+            {
+              "id": "4312100",
+              "name": "uniqe"
+            },
+            {
+              "id": "9838127",
+              "name": "nkeeei"
+            },
+            {
+              "id": "6600926",
+              "name": "ARTEM SHILOVETS"
+            },
+            {
+              "id": "11086609",
+              "name": "Voskresenskii"
+            }
+          ],
+          "durationMs": 161123,
+          "coverUri": "avatars.yandex.net/get-music-content/9837803/92726959.a.27463398-1/%%"
+        },
         "119463001": {
           "title": "Клуб (Bonus Track)",
           "artists": [
@@ -605,6 +628,70 @@
             ]
           ]
         },
+        "27463398": {
+          "title": "2007 ч.1",
+          "artists": [
+            {
+              "id": "4312100",
+              "name": "uniqe"
+            },
+            {
+              "id": "9838127",
+              "name": "nkeeei"
+            },
+            {
+              "id": "6600926",
+              "name": "ARTEM SHILOVETS"
+            }
+          ],
+          "coverUri": "avatars.yandex.net/get-music-content/9837803/92726959.a.27463398-1/%%",
+          "volumes": [
+            [
+              {
+                "id": "117568192"
+              },
+              {
+                "id": "117568193"
+              },
+              {
+                "id": "117568194"
+              },
+              {
+                "id": "117568195"
+              },
+              {
+                "id": "117568196"
+              },
+              {
+                "id": "117568198"
+              },
+              {
+                "id": "117568199"
+              },
+              {
+                "id": "116965007"
+              },
+              {
+                "id": "117568200"
+              },
+              {
+                "id": "117568201"
+              },
+              {
+                "id": "117568202"
+              },
+              {
+                "id": "117568203"
+              },
+              {
+                "id": "117568204"
+              },
+              {
+                "id": "117568205"
+              }
+            ]
+          ]
+        },
         "28302113": {
           "title": "Сладкая Кровь",
           "artists": [
@@ -965,6 +1052,10 @@
             {
               "id": "110355839",
               "durationMs": 127425
+            },
+            {
+              "id": "117568200",
+              "durationMs": 161123
             },
             {
               "id": "119463001",
