@@ -1,19 +1,19 @@
 {
   "project": "Yandex-Music-UnCensored-Data",
   "schemaVersion": 1,
-  "version": "1.0.11",
+  "version": "1.0.12",
   "counts": {
     "local_synthetic": 319,
-    "overlap": 1492,
-    "unique": 3468,
-    "unverified": 3468,
-    "yandex_candidates": 3149
+    "overlap": 1493,
+    "unique": 3473,
+    "unverified": 3473,
+    "yandex_candidates": 3154
   },
   "sources": [
     {
       "key": "legacy",
       "repository": "https://github.com/Hazzz895/FckCensorData",
-      "count": 1498
+      "count": 1504
     },
     {
       "key": "v2",
@@ -14697,6 +14697,14 @@
       "status": "pending_review"
     },
     {
+      "id": "109708192",
+      "kind": "yandex_candidate",
+      "sources": [
+        "legacy"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "109723181",
       "kind": "yandex_candidate",
       "sources": [
@@ -15461,6 +15469,7 @@
       "id": "111923527",
       "kind": "yandex_candidate",
       "sources": [
+        "legacy",
         "v2"
       ],
       "status": "pending_review"
@@ -15974,11 +15983,43 @@
       "status": "pending_review"
     },
     {
+      "id": "112996869",
+      "kind": "yandex_candidate",
+      "sources": [
+        "legacy"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "112996873",
+      "kind": "yandex_candidate",
+      "sources": [
+        "legacy"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "112996874",
+      "kind": "yandex_candidate",
+      "sources": [
+        "legacy"
+      ],
+      "status": "pending_review"
+    },
+    {
       "id": "112996875",
       "kind": "yandex_candidate",
       "sources": [
         "legacy",
         "v2"
+      ],
+      "status": "pending_review"
+    },
+    {
+      "id": "112996876",
+      "kind": "yandex_candidate",
+      "sources": [
+        "legacy"
       ],
       "status": "pending_review"
     },
